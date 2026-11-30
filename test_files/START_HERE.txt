@@ -1,0 +1,26 @@
+LocalMind disposable test files
+
+Open LocalMind and choose the LocalMind_Test_Files folder inside this package.
+Keep this instruction file and Expected_Categories.csv outside the selected folder.
+
+The folder contains 30 TXT documents and 10 sample PNG/JPG/JPEG images.
+There are 8 School documents, 8 Career documents, 8 Finances documents and
+6 Other documents. Ten images are expected to receive Photos.
+Ten supported files are inside Subfolder, including its Images folder.
+
+With Include subfolders checked, expect 40 supported files.
+With Include subfolders unchecked, expect 30 supported files.
+Add your own disposable DOCX and PDF copies to expand the test. Increase the
+expected counts by the number of supported files you add to each location.
+
+Compare suggestions with Expected_Categories.csv. Record actual categories,
+whether the source is Local AI or Simple rule, and any Needs your review results.
+These are labeled test expectations. A model can return an incorrect category.
+The text filenames omit course codes so the School TXT examples exercise the model.
+Your course-named DOCX/PDF copies can also test the course filename rule.
+
+Before testing moves, make a backup copy of the complete test folder outside
+the folder you select in LocalMind. Use the backup to reset the tests.
+Only approve files you intend to move. Use these disposable files for rename,
+undo, changed-source and destination-conflict checks.
+

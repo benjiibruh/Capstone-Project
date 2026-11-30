@@ -1,0 +1,1 @@
+Sample checking account statement. Beginning balance 1200 dollars. Payroll deposit 900 dollars. Utility payment 140 dollars. Ending account balance 1960 dollars.

@@ -1,0 +1,1 @@
+College database homework. Create an entity relationship diagram, describe primary and foreign keys and submit the completed assignment.

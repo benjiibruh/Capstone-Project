@@ -1,0 +1,1 @@
+Monthly electricity bill. Account balance due is 128 dollars. Review the billing period, payment due date and electricity usage.

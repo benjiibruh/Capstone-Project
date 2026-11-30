@@ -1,0 +1,41 @@
+﻿File relative to test folder,Expected category,Evidence type,Notes
+software_homework.txt,School,TXT content,
+research_essay.txt,School,TXT content,
+biology_notes.txt,School,TXT content,
+Subfolder\discussion_draft.txt,School,TXT content,
+database_assignment.txt,School,TXT content,
+exam_review.txt,School,TXT content,
+Subfolder\project_rubric.txt,School,TXT content,
+lab_instructions.txt,School,TXT content,
+resume_draft.txt,Career,TXT content,
+cover_letter.txt,Career,TXT content,
+interview_notes.txt,Career,TXT content,
+Subfolder\job_description.txt,Career,TXT content,
+employment_reference.txt,Career,TXT content,
+offer_letter.txt,Career,TXT content,
+Subfolder\career_goals.txt,Career,TXT content,
+work_history.txt,Career,TXT content,
+monthly_budget.txt,Finances,TXT content,
+bank_statement.txt,Finances,TXT content,
+utility_bill.txt,Finances,TXT content,
+Subfolder\tax_summary.txt,Finances,TXT content,
+savings_plan.txt,Finances,TXT content,
+credit_card_bill.txt,Finances,TXT content,
+Subfolder\rent_receipt.txt,Finances,TXT content,
+grocery_spending.txt,Finances,TXT content,
+recipe_collection.txt,Other,TXT content,
+novel_reading_list.txt,Other,TXT content,
+garden_notes.txt,Other,TXT content,
+Subfolder\camping_checklist.txt,Other,TXT content,
+game_notes.txt,Other,TXT content,
+cleaning_checklist.txt,Other,TXT content,
+family_picnic.png,Photos,Image filename and metadata,Image content recognition is outside the application scope.
+vacation_beach.jpg,Photos,Image filename and metadata,Image content recognition is outside the application scope.
+birthday_photo.jpeg,Photos,Image filename and metadata,Image content recognition is outside the application scope.
+mountain_trip.png,Photos,Image filename and metadata,Image content recognition is outside the application scope.
+pet_portrait.jpg,Photos,Image filename and metadata,Image content recognition is outside the application scope.
+garden_photo.jpeg,Photos,Image filename and metadata,Image content recognition is outside the application scope.
+sunset_photo.png,Photos,Image filename and metadata,Image content recognition is outside the application scope.
+Subfolder\Images\holiday_snapshot.jpg,Photos,Image filename and metadata,Image content recognition is outside the application scope.
+Subfolder\Images\park_walk.jpeg,Photos,Image filename and metadata,Image content recognition is outside the application scope.
+Subfolder\Images\weekend_photo.png,Photos,Image filename and metadata,Image content recognition is outside the application scope.
