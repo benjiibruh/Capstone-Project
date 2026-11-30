@@ -1,0 +1,13 @@
+/runtime/
+/dist/
+/build/
+/.venv/
+/submission/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.spec
+*.zip
+*.sqlite3*
+.env
+.env.*
